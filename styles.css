@@ -1,0 +1,103 @@
+/* Animated gradient background */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(-45deg, #1f1c2c, #928dab, #2c5364, #0f2027);
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+  min-height: 100vh;
+}
+
+/* Animate gradient smoothly */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Card styling */
+.form-card {
+  width: 100%;
+  max-width: 520px;
+  background: rgba(255, 255, 255, 0.92);
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Floating effect on hover */
+.form-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+
+/* Title */
+h2 {
+  font-weight: 700;
+  color: #2b2b2b;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Inputs */
+input.form-control {
+  border-radius: 12px;
+  padding: 0.65rem;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease;
+}
+
+/* Input focus with glow */
+input.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 10px rgba(102, 126, 234, 0.6);
+  outline: none;
+  transform: scale(1.02);
+}
+
+/* Valid/invalid outlines for live feedback */
+input.is-invalid {
+  border-color: #dc3545 !important;
+  box-shadow: 0 0 10px rgba(220,53,69,0.3);
+}
+
+input.is-valid {
+  border-color: #198754 !important;
+  box-shadow: 0 0 10px rgba(25,135,84,0.35);
+}
+
+/* Button */
+.btn-primary {
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  border: none;
+  font-size: 1.05rem;
+  padding: .65rem;
+  border-radius: 14px;
+  transition: all 0.35s ease;
+  box-shadow: 0 6px 15px rgba(102,126,234,0.4);
+}
+
+/* Button hover with glow */
+.btn-primary:hover {
+  background: linear-gradient(90deg, #764ba2, #667eea);
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 10px 22px rgba(118, 75, 162, 0.5);
+}
+
+/* Button click (active) effect */
+.btn-primary:active {
+  transform: scale(0.97);
+  box-shadow: 0 4px 12px rgba(102,126,234,0.3);
+}
+
+/* smaller error text spacing */
+small.text-danger {
+  display: block;
+  margin-top: .35rem;
+  min-height: 1.1rem;
+  font-size: 0.85rem;
+}
+
+/* Smooth fade-in for error messages */
+small.text-danger {
+  transition: opacity 0.3s ease;
+}
